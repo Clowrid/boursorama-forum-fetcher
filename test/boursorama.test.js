@@ -161,6 +161,19 @@ test('parseTopics extrait titre, lien absolu et date de la même ligne', () => {
   ]);
 });
 
+test("parseTopics n'analyse que le tableau des sujets, avec le même résultat", () => {
+  const noise = (n) => '<div><a href="/x" title="Voir le sujet">bruit</a></div>'.repeat(n);
+  const page = `<html><body>${noise(500)}${FORUM_HTML}<table><tr><td>pied</td></tr></table>${noise(500)}</body></html>`;
+  const fragment = b.topicsFragment(page);
+  assert.ok(fragment.startsWith('<table>') && fragment.length < FORUM_HTML.length + 10);
+  assert.deepEqual(b.parseTopics(page), b.parseTopics(FORUM_HTML));
+  assert.equal(b.topicsFragment('<p>aucun sujet</p>'), '');
+  // Structure inattendue (pas de <table>) : on garde toute la page.
+  const loose = '<div class="c-table__date"><a href="/bourse/forum/1rPCOV/detail/9/" title="Voir le sujet">Seul</a></div>';
+  assert.equal(b.topicsFragment(loose), loose);
+  assert.equal(b.parseTopics(loose)[0].title, 'Seul');
+});
+
 const attr = (value) => JSON.stringify(value).replace(/"/g, '&quot;');
 const QUOTE_HTML = `
 <div data-ist-init="${attr({ symbol: '$INDU', last: 50760.79, previousClose: 51156.87 })}"></div>
