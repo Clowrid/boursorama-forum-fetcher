@@ -105,3 +105,6 @@ dist
 
 #phpstorm
 .idea
+
+# macOS
+.DS_Store

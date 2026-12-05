@@ -1,5 +1,53 @@
 [
   {
+    "code": "COV",
+    "displayName": "Covivio",
+    "boursoramaCode": "1rPCOV",
+    "yahooTicker": "COV.PA",
+    "wikipediaTitle": "Covivio",
+    "portfolio": true
+  },
+  {
+    "code": "GFC",
+    "displayName": "Gecina",
+    "boursoramaCode": "1rPGFC",
+    "yahooTicker": "GFC.PA",
+    "wikipediaTitle": "Gecina",
+    "portfolio": true
+  },
+  {
+    "code": "MERY",
+    "displayName": "Mercialys",
+    "boursoramaCode": "1rPMERY",
+    "yahooTicker": "MERY.PA",
+    "wikipediaTitle": "Mercialys",
+    "portfolio": true
+  },
+  {
+    "code": "CARM",
+    "displayName": "Carmila",
+    "boursoramaCode": "1rPCARM",
+    "yahooTicker": "CARM.PA",
+    "wikipediaTitle": "Carmila",
+    "portfolio": true
+  },
+  {
+    "code": "COVH",
+    "displayName": "Covivio Hotels",
+    "boursoramaCode": "1rPCOVH",
+    "yahooTicker": "COVH.PA",
+    "wikipediaTitle": "Covivio_Hotels",
+    "portfolio": true
+  },
+  {
+    "code": "ICAD",
+    "displayName": "Icade",
+    "boursoramaCode": "1rPICAD",
+    "yahooTicker": "ICAD.PA",
+    "wikipediaTitle": "Icade",
+    "portfolio": true
+  },
+  {
     "code": "TTE",
     "displayName": "TotalEnergies",
     "boursoramaCode": "1rPTTE",
@@ -56,13 +104,6 @@
     "wikipediaTitle": "Amundi"
   },
   {
-    "code": "COV",
-    "displayName": "Covivio",
-    "boursoramaCode": "1rPCOV",
-    "yahooTicker": "COV.PA",
-    "wikipediaTitle": "Covivio"
-  },
-  {
     "code": "CBOT",
     "displayName": "CBO Territoria",
     "boursoramaCode": "1rEPCBOT",
@@ -84,20 +125,6 @@
     "wikipediaTitle": "Rubis_(entreprise)"
   },
   {
-    "code": "GFC",
-    "displayName": "Gecina",
-    "boursoramaCode": "1rPGFC",
-    "yahooTicker": "GFC.PA",
-    "wikipediaTitle": "Gecina"
-  },
-  {
-    "code": "ICAD",
-    "displayName": "Icade",
-    "boursoramaCode": "1rPICAD",
-    "yahooTicker": "ICAD.PA",
-    "wikipediaTitle": "Icade"
-  },
-  {
     "code": "URW",
     "displayName": "Unibail-Rodamco-Westfield",
     "boursoramaCode": "1rPURW",
@@ -116,7 +143,7 @@
     "displayName": "Jacquet Metals",
     "boursoramaCode": "1rPJCQ",
     "yahooTicker": "JCQ.PA",
-    "wikipediaTitle": "Jacquet_Metals"
+    "wikipediaTitle": "Jacquet_Metals_Service"
   },
   {
     "code": "GRVO",
@@ -143,7 +170,7 @@
     "displayName": "Kaufman & Broad",
     "boursoramaCode": "1rPKOF",
     "yahooTicker": "KOF.PA",
-    "wikipediaTitle": "Kaufman_%26_Broad"
+    "wikipediaTitle": "Kaufman_&_Broad"
   },
   {
     "code": "CS",
@@ -171,7 +198,7 @@
     "displayName": "Groupe LDLC",
     "boursoramaCode": "1rPALLDL",
     "yahooTicker": "ALLDL.PA",
-    "wikipediaTitle": "LDLC.com"
+    "wikipediaTitle": "Groupe_LDLC"
   },
   {
     "code": "RF",
@@ -185,7 +212,7 @@
     "displayName": "Prodways Group",
     "boursoramaCode": "1rPALPDX",
     "yahooTicker": "ALPDX.PA",
-    "wikipediaTitle": "Prodways"
+    "wikipediaTitle": "Prodways_Group"
   },
   {
     "code": "IDIP",
@@ -207,18 +234,11 @@
     "yahooTicker": "DPAM.PA"
   },
   {
-    "code": "COVH",
-    "displayName": "Covivio Hotels",
-    "boursoramaCode": "1rPCOVH",
-    "yahooTicker": "COVH.PA",
-    "wikipediaTitle": "Covivio_Hotels"
-  },
-  {
     "code": "ABCA",
     "displayName": "ABC Arbitrage",
     "boursoramaCode": "1rPABCA",
     "yahooTicker": "ABCA.PA",
-    "wikipediaTitle": "ABC_arbitrage"
+    "wikipediaTitle": "ABC_Arbitrage"
   },
   {
     "code": "HCO",
@@ -233,13 +253,6 @@
     "boursoramaCode": "1rPTEP",
     "yahooTicker": "TEP.PA",
     "wikipediaTitle": "Teleperformance"
-  },
-  {
-    "code": "MERY",
-    "displayName": "Mercialys",
-    "boursoramaCode": "1rPMERY",
-    "yahooTicker": "MERY.PA",
-    "wikipediaTitle": "Mercialys"
   },
   {
     "code": "PUB",
